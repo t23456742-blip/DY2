@@ -10,7 +10,7 @@ struct ContentView: View {
     private let bgBottom = Color(red: 0.08, green: 0.10, blue: 0.16)
 
     var body: some View {
-        ZStack(alignment: .bottomTrailing) {
+        ZStack {
             LinearGradient(colors: [bgTop, bgBottom], startPoint: .topLeading, endPoint: .bottomTrailing)
                 .ignoresSafeArea()
 
@@ -31,14 +31,6 @@ struct ContentView: View {
                 .padding(.bottom, 24)
             }
 
-            Text("微信 pw68699")
-                .font(.caption2.weight(.semibold))
-                .foregroundColor(.white.opacity(0.8))
-                .padding(.horizontal, 10)
-                .padding(.vertical, 7)
-                .background(.ultraThinMaterial)
-                .clipShape(Capsule())
-                .padding(14)
         }
         .preferredColorScheme(.dark)
         .environment(\.locale, Locale(identifier: "zh_CN"))
@@ -61,7 +53,7 @@ struct ContentView: View {
                 Text("票据迁移")
                     .font(.system(size: 26, weight: .bold))
                     .foregroundColor(.white)
-                Text("v2.1")
+                Text("v2.1.2")
                     .font(.caption2.weight(.bold))
                     .foregroundColor(accent)
                     .padding(.horizontal, 6)
